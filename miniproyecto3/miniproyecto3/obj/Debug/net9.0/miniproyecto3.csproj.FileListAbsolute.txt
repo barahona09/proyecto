@@ -1,0 +1,14 @@
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\bin\Debug\net9.0\miniproyecto3.exe
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\bin\Debug\net9.0\miniproyecto3.deps.json
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\bin\Debug\net9.0\miniproyecto3.runtimeconfig.json
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\bin\Debug\net9.0\miniproyecto3.dll
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\bin\Debug\net9.0\miniproyecto3.pdb
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\obj\Debug\net9.0\miniproyecto3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\obj\Debug\net9.0\miniproyecto3.AssemblyInfoInputs.cache
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\obj\Debug\net9.0\miniproyecto3.AssemblyInfo.cs
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\obj\Debug\net9.0\miniproyecto3.csproj.CoreCompileInputs.cache
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\obj\Debug\net9.0\miniproyecto3.dll
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\obj\Debug\net9.0\refint\miniproyecto3.dll
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\obj\Debug\net9.0\miniproyecto3.pdb
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\obj\Debug\net9.0\miniproyecto3.genruntimeconfig.cache
+C:\Users\cbara\OneDrive\Documentos\programacion2025\miniproyecto3\miniproyecto3\obj\Debug\net9.0\ref\miniproyecto3.dll
